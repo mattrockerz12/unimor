@@ -10,7 +10,7 @@ Unimor is a furniture shopping app for iOS and Android. The Figma template has 4
 
 | Layer | Choice | Role in Unimor |
 | --- | --- | --- |
-| Mobile | React Native + Expo (SDK 58), TypeScript | App shell, Expo Router file-based navigation, EAS builds |
+| Mobile | React Native + Expo (SDK 55), TypeScript | App shell, Expo Router file-based navigation, EAS builds |
 | State | Redux Toolkit + RTK Query | Auth session mirror, cart, filters, server cache |
 | Local storage | Async Storage (+ Expo SecureStore for the session) | Onboarding flag, cart draft, recent searches, persisted Redux slices |
 | API | Express (Node 22), TypeScript | REST under /api/v1, Stripe webhooks, upload signing |
